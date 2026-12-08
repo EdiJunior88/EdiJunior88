@@ -196,11 +196,11 @@ ASTRO
 
 <h3>👯 Seguidores Recentes</h3>
 
+[Kwynto](https://github.com/Kwynto)<br>
 [niltoncezarramones-cmd](https://github.com/niltoncezarramones-cmd)<br>
 [thiagonddev](https://github.com/thiagonddev)<br>
 [shahidazam2020-oss](https://github.com/shahidazam2020-oss)<br>
 [AhmadJeddi](https://github.com/AhmadJeddi)<br>
-[chahe-dridi](https://github.com/chahe-dridi)<br>
 
 <hr>
   
