@@ -196,11 +196,11 @@ ASTRO
 
 <h3>👯 Seguidores Recentes</h3>
 
+[ThaboMokoena261183](https://github.com/ThaboMokoena261183)<br>
+[SeismicNG](https://github.com/SeismicNG)<br>
 [Kwynto](https://github.com/Kwynto)<br>
 [niltoncezarramones-cmd](https://github.com/niltoncezarramones-cmd)<br>
 [thiagonddev](https://github.com/thiagonddev)<br>
-[shahidazam2020-oss](https://github.com/shahidazam2020-oss)<br>
-[AhmadJeddi](https://github.com/AhmadJeddi)<br>
 
 <hr>
   
