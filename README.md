@@ -196,11 +196,11 @@ ASTRO
 
 <h3>👯 Seguidores Recentes</h3>
 
+[luciano-veiga](https://github.com/luciano-veiga)<br>
 [GitNegresco](https://github.com/GitNegresco)<br>
 [bmxv](https://github.com/bmxv)<br>
 [Kwynto](https://github.com/Kwynto)<br>
 [niltoncezarramones-cmd](https://github.com/niltoncezarramones-cmd)<br>
-[thiagonddev](https://github.com/thiagonddev)<br>
 
 <hr>
   
