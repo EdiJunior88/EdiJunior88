@@ -196,11 +196,11 @@ ASTRO
 
 <h3>👯 Seguidores Recentes</h3>
 
-[luciano-veiga](https://github.com/luciano-veiga)<br>
-[GitNegresco](https://github.com/GitNegresco)<br>
-[bmxv](https://github.com/bmxv)<br>
-[Kwynto](https://github.com/Kwynto)<br>
-[niltoncezarramones-cmd](https://github.com/niltoncezarramones-cmd)<br>
+[tobias-volckmann162](https://github.com/tobias-volckmann162)<br>
+[contatosolario](https://github.com/contatosolario)<br>
+[matrizsistemas18](https://github.com/matrizsistemas18)<br>
+[fernandorototech](https://github.com/fernandorototech)<br>
+[agenciabesouro](https://github.com/agenciabesouro)<br>
 
 <hr>
   
