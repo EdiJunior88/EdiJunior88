@@ -196,11 +196,11 @@ ASTRO
 
 <h3>👯 Seguidores Recentes</h3>
 
-[tobias-volckmann162](https://github.com/tobias-volckmann162)<br>
-[contatosolario](https://github.com/contatosolario)<br>
 [matrizsistemas18](https://github.com/matrizsistemas18)<br>
 [fernandorototech](https://github.com/fernandorototech)<br>
 [agenciabesouro](https://github.com/agenciabesouro)<br>
+[joestarChan](https://github.com/joestarChan)<br>
+[pivotecia](https://github.com/pivotecia)<br>
 
 <hr>
   
